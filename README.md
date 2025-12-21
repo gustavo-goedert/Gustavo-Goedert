@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, this is my graphic design website👋
 
 <!--
 **gustavo-goedert/Gustavo-Goedert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
